@@ -1,4 +1,11 @@
-{ stdenv, fetchurl, zlib, openssl, sqlite, libffi }:
+{
+  stdenv,
+  fetchurl,
+  zlib,
+  openssl,
+  sqlite,
+  libffi,
+}:
 
 stdenv.mkDerivation {
   pname = "python3-custom";

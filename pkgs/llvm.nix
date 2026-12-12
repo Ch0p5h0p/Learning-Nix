@@ -1,4 +1,11 @@
-{ stdenv, fetchFromGitHub, cmake, ninja, python3, zlib }:
+{
+  stdenv,
+  fetchFromGitHub,
+  cmake,
+  ninja,
+  python3,
+  zlib,
+}:
 
 stdenv.mkDerivation {
   pname = "llvm-custom";

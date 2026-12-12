@@ -1,4 +1,8 @@
-{ stdenv, fetchFromGitHub, python3 }:
+{
+  stdenv,
+  fetchFromGitHub,
+  python3,
+}:
 
 stdenv.mkDerivation {
   pname = "ninja-custom";

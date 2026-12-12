@@ -1,4 +1,9 @@
-{ stdenv, fetchFromGitHub, python3, openssl }:
+{
+  stdenv,
+  fetchFromGitHub,
+  python3,
+  openssl,
+}:
 
 stdenv.mkDerivation {
   pname = "cmake-custom";

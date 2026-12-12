@@ -1,4 +1,8 @@
-{ stdenv, fetchurl, perl }:
+{
+  stdenv,
+  fetchurl,
+  perl,
+}:
 
 stdenv.mkDerivation {
   pname = "openssl-custom";
